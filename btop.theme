@@ -1,0 +1,70 @@
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#150B06"
+
+# Main text color
+theme[main_fg]="#ffffff"
+
+# Title color for boxes
+theme[title]="#e0a785"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#FDDB86"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#523b2f"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#ffffff"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#523b2f"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#e0a785"
+
+# Box outline and divider line color
+theme[cpu_box]="#FDECAD"
+theme[mem_box]="#FDECAD"
+theme[net_box]="#FDECAD"
+theme[proc_box]="#FDECAD"
+theme[div_line]="#523b2f"
+
+# Gradient for all meters and graphs
+theme[temp_start]="#FDDB86"
+theme[temp_mid]="#d7a47f"
+theme[temp_end]="#FDECAD"
+
+
+theme[cpu_start]="#FDDB86"
+theme[cpu_mid]="#d7a47f"
+theme[cpu_end]="#FDECAD"
+
+
+theme[free_start]="#d7a47f"
+theme[free_mid]="#FDE394"
+theme[free_end]="#FDE394"
+
+
+theme[cached_start]="#FDE394"
+theme[cached_mid]="#FDE394"
+theme[cached_end]="#FDE394"
+
+
+theme[available_start]="#FDDB86"
+theme[available_mid]="#FDDB86"
+theme[available_end]="#FDDB86"
+
+
+theme[used_start]="#FDECAD"
+theme[used_mid]="#FDECAD"
+theme[used_end]="#FDECAD"
+
+
+theme[download_start]="#FDE394"
+theme[download_mid]="#FDDB86"
+theme[download_end]="#d7a47f"
+
+
+theme[upload_start]="#FDE394"
+theme[upload_mid]="#FDDB86"
+theme[upload_end]="#d7a47f"
